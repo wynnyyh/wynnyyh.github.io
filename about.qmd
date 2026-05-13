@@ -1,9 +1,7 @@
 ---
-title: "About"
+title: "My FYP Project"
 ---
 
-About this site
+My FYP project in Polytechnic was to create a functional beverage with gold flakes floating in it.
 
-```{r}
-1 + 1
-```
+
